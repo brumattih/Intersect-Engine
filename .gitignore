@@ -215,3 +215,5 @@ pip-log.txt
 packages/
 
 .vs/
+config.bat
+node_modules
